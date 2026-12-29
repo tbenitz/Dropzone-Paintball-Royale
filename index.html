@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DROPZONE — Paintball Royale</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'><path fill='%23ff6927' d='M0 10h60L30 55Z'/><path fill='%23041420' d='M15 15h30L30 38Z'/></svg>">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<canvas id="world" tabindex="0"></canvas><canvas id="hud"></canvas>
+<section id="home">
+<header><div class="logo"><svg viewBox="0 0 58 42"><path fill="currentColor" d="M0 2h58L29 42ZM13 8l16 23L45 8H36L29 19L22 8Z"/></svg><span>ALDER COUNTY</span></div>
+<nav><button class="active" data-tab="play">PLAY</button><button data-tab="career">CAREER</button><button data-tab="controls">FIELD GUIDE</button><button data-tab="settings">SETTINGS</button></nav>
+<div class="rank" id="rank">LV 01</div></header>
+<main>
+<div id="play">
+<div class="kicker"><i></i> PAINTBALL ROYALE</div><h1>DROPZONE</h1>
+<p class="tagline">One elimination earns your next drop.<br>Stay ahead of the red haze. Be the last one standing.</p>
+<div class="config" id="config"></div>
+<div class="go"><button class="primary" id="deploy">DEPLOY <b>»</b></button><button id="quick">QUICK DROP</button></div>
+</div>
+</main>
+<footer><span><i></i> LOCAL SIMULATION</span><span id="saveState">SAVING ON DEVICE</span></footer>
+</section>
+<div id="screen" hidden></div>
+<div id="status" hidden></div>
+<noscript>Enable JavaScript to play.</noscript>
+<script src="./dropzone.js"></script>
+</body></html>
